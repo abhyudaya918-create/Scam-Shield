@@ -6,9 +6,6 @@ A tool that estimates how risky a suspicious message looks and explains why. It 
 
 **This is an estimate, not a guarantee.** A Low score does not mean a message is safe.
 
-## Background
-
-Scam Shield began as a basic group project at a hackathon at Oberoi International School (JVLR). I later improved it on my own. After the original files were lost, I started rebuilding it with help from Claude, an AI assistant.
 
 ## How it works
 
