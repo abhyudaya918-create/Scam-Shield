@@ -1,5 +1,4 @@
 function analyse(message) {
-  // Cut at a space that follows . ! or ?, or at a new line (links stay whole)
   const sentences = message.split(/(?<=[.!?])\s+|\n+/);
   let score = 0;
   const reasons = [];
