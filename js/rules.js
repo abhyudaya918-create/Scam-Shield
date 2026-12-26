@@ -1,11 +1,8 @@
-// Each rule has a name, points, a pattern to find, a pattern to ignore and a reason.
 const RULES = [
   {
     name: "secret_request",
     points: 45,
-    // an action word, then (in the same sentence) a secret word
     find: /\b(share|send|tell|give|enter|read|forward)\b.*\b(otp|pin|cvv|password|(verification|security|\d[ -]?digit) (code|number))\b/i,
-    // a warning such as "do not share" is not a request
     ignore: /\b(do not|don't|don’t|never)\s+(share|send|tell|give|enter|read|forward)\b/i,
     reason: "It asks for a secret code or password. Do not share it."
   },
@@ -18,7 +15,7 @@ const RULES = [
   {
     name: "link",
     points: 20,
-    find: /https?:\/\/|www\.|\[link\]/i,
+    find: /https?:\/\/|www\.|\[link\]|(?<![@\w.-])([\w-]+\.)+(com|in|co|net|org|info|xyz|top|ly|io|me|gd|cc)\b/i,
     reason: "It contains a link. Do not open it unless you trust the sender."
   },
   {
@@ -36,7 +33,6 @@ const RULES = [
   {
     name: "prize",
     points: 50,
-    // "one a" catches the common typo for "won a"
     find: /\b(you have|you've|you|u)( just)? (won|one a)\b|\blucky draw\b|\blottery\b/i,
     reason: "It says you won something. Be careful if you never entered."
   },
@@ -98,7 +94,7 @@ const RULES = [
   {
     name: "big_amount",
     points: 20,
-    find: /\b\d+ ?(lakh|lakhs|crore|crores|million|millions|thousand|thousands)\b/i,
+    find: /\b\d+ ?(lakh|lakhs|crore|crores|million|millions)\b/i,
     reason: "It mentions a very large amount of money."
   },
   {
