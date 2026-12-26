@@ -2,7 +2,7 @@
 
 A tool that estimates how risky a suspicious message looks and explains why. It gives a score from 0 to 100 and a level: Low, Medium or High.
 
-**Status:** early prototype. The detector and test page work. The user interface is not built yet.
+**Status:** early prototype. The detector and interface work. Machine Learning to be added.
 
 **This is an estimate, not a guarantee.** A Low score does not mean a message is safe.
 
