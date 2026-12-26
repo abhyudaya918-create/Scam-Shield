@@ -1,4 +1,3 @@
-// Turn CSV text into a list of rows. Commas inside "quotes" do not split a cell.
 function readCSV(text) {
   const rows = [];
   let row = [], cell = "", quoted = false;
