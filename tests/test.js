@@ -36,7 +36,7 @@ function runTests(text) {
     } else if (label === "normal") {
       normals++;
       if (flagged) { falseAlarms++; mistake = "FALSE ALARM"; }
-    }  // "unsure" rows are not counted
+    } 
 
     if (mistake) mistakes.push(`${row[column("id")]} ${mistake} (${result.score}): ${message}`);
   }
