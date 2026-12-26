@@ -28,7 +28,7 @@ function showResult() {
   result.style.setProperty("--level", colours[level]);
 
   const list = document.getElementById("reasons");
-  list.replaceChildren();  // remove the old reasons
+  list.replaceChildren();
   for (const reason of reasons) {
     const item = document.createElement("li");
     item.textContent = reason;
@@ -41,8 +41,7 @@ function showResult() {
 document.getElementById("analyse").addEventListener("click", showResult);
 document.getElementById("example").addEventListener("click", () => {
   box.value = examples[next];
-  next = (next + 1) % examples.length;  // go round the three examples
-  result.hidden = true;  // wait for the Analyse button
+  next = (next + 1) % examples.length; 
+  result.hidden = true;  
 });
-// Hide an old result when the message changes
 box.addEventListener("input", () => result.hidden = true);
