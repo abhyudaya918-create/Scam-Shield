@@ -4,7 +4,6 @@ function analyse(message) {
   const reasons = [];
 
   for (const rule of RULES) {
-    // Is there any sentence that matches and is not a warning?
     const found = sentences.some(s => rule.find.test(s) && !(rule.ignore && rule.ignore.test(s)));
     if (found) {
       score += rule.points;
